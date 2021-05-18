@@ -1,3 +1,5 @@
+[Ethereum Foundation](https://esp.ethereum.foundation/en/grants/)
+
 [Filecoin Foundation](https://old-filecoin-foundation.on.fleek.co/grants/)
 
 [Graph Foundation](https://www.notion.so/The-Graph-Foundation-Grants-445138b51ce144689495cb5e37be0ef7)
